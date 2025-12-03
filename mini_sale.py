@@ -35,3 +35,12 @@ plt.ylabel("Revenue")
 plt.tight_layout()
 plt.savefig("revenue_by_day")
 plt.show()
+
+# revenue by product
+df.groupby("product")["revenue"].sum().plot()
+plt.title("Revenue by Product")
+plt.xlabel("Product")
+plt.ylabel("Revenue")
+plt.tight_layout()
+plt.savefig("revenue_by_product")
+plt.show()
