@@ -1,52 +1,45 @@
 
-📊 Mini Sales Analysis – Python Project
+📊 Mini Sales Analysis Project
 
-This mini project demonstrates a basic sales analysis using Python.
-It includes a simple script that calculates key metrics and performs elementary data processing.
+A simple Python data analysis project using Pandas and Matplotlib.
 
-📁 Files Included
+🔍 What this project does
 
-mini_sale.py – Main Python script that loads data, performs calculations, and prints key results.
+Creates a small sales dataset directly inside the code using StringIO
 
-README.md – Project description.
-
-🛠 What the Script Does
-
-Loads a small hard-coded dataset (included inside the Python script)
-
-Cleans and processes the data
+Loads and cleans the data
 
 Calculates basic KPIs:
 
 Total revenue
 
-Revenue per day
+Top-selling product
 
-Revenue per product
+Generates 2 visualizations:
 
-Prints results to the console
+Revenue by day
 
-🎯 Purpose of the Project
+Revenue by product
 
-This project is part of a beginner-friendly portfolio to showcase:
+📁 Files included
 
-Basic Python coding
+mini_sale.py → main script (contains dataset + analysis)
 
-Use of Pandas for data analysis
+revenue_by_day.png → generated chart
 
-Understanding of revenue KPIs
+revenue_by_product.png → generated chart
 
-🚀 How to Run
-
-Install dependencies:
-
-pip install pandas matplotlib
-
-
-Run the script:
-
+▶️ How to run
 python mini_sale.py
 
-📌 Notes
+🎯 Purpose
 
-This is a simple learning project created to demonstrate foundational data analysis skills.
+This project demonstrates basic skills in:
+
+Data manipulation with Pandas
+
+KPI calculation
+
+Data visualization with Matplotlib
+
+Working with in-memory datasets (StringIO)
